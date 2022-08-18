@@ -29,16 +29,23 @@ from pyuseful.classtools.require import RequireDictParser
 
 class Test(RequireDictParser):
     # keys 'a' and 'b' must in a dict or json file
-    require = ("a", "b")        
+    require = ("a", "b")     
+
     require_any = (
         # either key 'x' or 'y' must be in a dict or json file
         (("x", "y"), 1),  
-        # either combination must be in a dict or json file: 'q' & 'w', 'q' & 'e', 'w' & 'e'      
+        # either combination must be in a dict or json file: 
+        # 'q' & 'w', 'q' & 'e', 'w' & 'e'      
         (("q", "w", "e"), 2)    
     )
 
+    # parse str values as numbers ('True' by default)
+    infer_numbers = True
+
     def declare_args(self):
-        # typing the attributes and init values
+        """ Typing the attributes or setting init values as 'None',
+        will raise an error on trying to set a different value
+        """
         self.a: float
         self.b: float
 
