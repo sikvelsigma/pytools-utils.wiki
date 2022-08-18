@@ -1,4 +1,3 @@
-# <kbd>postinit</kbd>
 ## Contains:
 - <kbd>class `PostInit`</kbd>
 

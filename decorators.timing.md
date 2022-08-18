@@ -1,4 +1,3 @@
-# <kbd>timing</kbd>
 ## Contains:
 - <kbd>decorator `time_exec`</kbd>
 

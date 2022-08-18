@@ -1,4 +1,3 @@
-# <kbd>require</kbd>
 ## Contains:
 - <kbd>decorator `require_condition`</kbd>
 

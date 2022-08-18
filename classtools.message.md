@@ -1,4 +1,3 @@
-# <kbd>message</kbd>
 ## Contains:
 - <kbd>class `MessageThread`</kbd>
 

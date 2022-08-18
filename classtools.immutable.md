@@ -1,5 +1,4 @@
-# <kbd>immutable</kbd>
-## Contains:
+## Summery:
 - <kbd>class `ImmutableProperties`</kbd>
 
 Inhereting from `ImmutableProperties` allows to set attributes of a class only once

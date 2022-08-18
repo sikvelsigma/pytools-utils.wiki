@@ -1,4 +1,3 @@
-# <kbd>thread</kbd>
 ## Contains:
 - <kbd>decorator `repeat_timer`</kbd>
 
