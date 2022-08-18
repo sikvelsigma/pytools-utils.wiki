@@ -1,4 +1,4 @@
-## Contains:
+## Summery
 - <kbd>class `RequireAttrs`</kbd> 
 
 Inhereting from `RequireAttrs` forces you to specify what attributes must be set at the end of `__init__` call by defining `require` tuple
@@ -8,7 +8,7 @@ Inhereting from `RequireDictParser` let's you parse a `dict` (or `json` file) wh
 
 ---
 
-## Usage:
+## RequireAttrs
 ```python
 from pyuseful.classtools.require import RequireAttrs
 
@@ -22,6 +22,8 @@ class Test(RequireAttrs):
 t = Test()
 ```
 
+---
+## RequireDictParser
 ```python
 from pyuseful.classtools.require import RequireDictParser
 

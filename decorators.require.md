@@ -1,4 +1,4 @@
-## Contains:
+## Summery
 - <kbd>decorator `require_condition`</kbd>
 
 For usage in a class, let's you set a condition in which a method is allowed to be called
@@ -13,7 +13,7 @@ Functions decorated with `limit` are allowed to be called on set amount of times
 
 ---
 
-## Usage:
+## require_condition
 ```python
 from pyuseful.decorators.require import require_condition
 
@@ -54,4 +54,17 @@ t.inc_a()     # b>=a == True -> a=1, b=2
 # t.inc_b()   # a>=b == False -> will raise an error
 t.inc_a()     # b>=a == True -> a=2, b=2
 t.inc_b()     # a>=b == True -> a=2, b=3
+```
+
+---
+## once
+```python
+from pyuseful.decorators.require import once
+```
+---
+
+## limit
+
+```python
+from pyuseful.decorators.require import limit
 ```

@@ -1,11 +1,11 @@
-## Contains:
+## Summery
 - <kbd>decorator `time_exec`</kbd>
 
 Adds `last_call_elapsed`, `total_time` attributes to a function.
 
 ---
 
-## Usage:
+## time_exec
 ```python
 from pyuseful.decorators.timing import time_exec
 
