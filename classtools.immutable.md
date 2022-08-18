@@ -10,7 +10,8 @@ from pyuseful.classtools.immutable import ImmutableProperties
 
 class Test(ImmutableProperties):
     # change all attributes once their value is not None will raise an error
-    # except if the attribute has '__' prefix
+    # except if the attribute starts with str in 'mut_prefix'
+    mut_prefix = ("__", )
     def __init__(self):
         self.a = 1
         self.b = 2
@@ -23,7 +24,9 @@ class Test(ImmutableProperties):
         self.__i += 1
 
 t = Test()
+t.inc() # this will NOT raise an error
+t.c = 1 # this will NOT raise an error
+
 # t.a = 0 # this will raise an error
 # t.fun() # this will also raise an error
-t.inc() # this will NOT raise an error
 ```

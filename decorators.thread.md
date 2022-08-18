@@ -9,5 +9,17 @@ Sets a separate thread that will call a function every set amount of seconds. Re
 ```python
 from pyuseful.decorators.thread import repeat_timer
 
+import time
 
+@repeat_timer(timer=1, get_nones=False, get_false=False)
+def fun(msg):
+    print(msg)
+    return 1
+
+a = fun("hi")
+time.sleep(2)
+print(a.get())
+time.sleep(2)
+print(a.get())
+a.stop()
 ```
