@@ -1,4 +1,4 @@
-## Summery
+# Summery
 - <kbd>decorator `require_condition`</kbd>
 
 For usage in a class, let's you set a condition in which a method is allowed to be called
@@ -11,7 +11,7 @@ Functions decorated with `once` either always return the result of the 1st call 
 
 Functions decorated with `limit` are allowed to be called on set amount of times
 
----
+# Contains
 
 ## require_condition
 ```python

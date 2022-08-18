@@ -1,4 +1,4 @@
-## Summery
+# Summery
 - <kbd>class `PostInit`</kbd>
 
 Inhereting from `PostInit` adds a call to `__postinit__` method after `__init__` call was completed
@@ -6,7 +6,7 @@ Inhereting from `PostInit` adds a call to `__postinit__` method after `__init__`
 
 Inhereting from `PostInitMeta` is not advised
 
----
+# Contains
 
 ## PostInit
 ```python
