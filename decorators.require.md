@@ -11,6 +11,10 @@ Functions decorated with `once` either always return the result of the 1st call 
 
 Functions decorated with `limit` are allowed to be called on set amount of times
 
+- <kbd>decorator `try_times`</kbd>
+
+Functions decorated with `try_times` will be called several times if they raise an error
+
 # Contains
 
 ## require_condition
@@ -91,4 +95,22 @@ def fun():
 fun()  # 1st call is allowed
 fun()  # 2nd call is allowed
 # fun()  # 3rd call, this will raise an error
+```
+
+## try_times
+
+```python
+from pyuseful.decorators.require import try_times
+
+# will try calling fun1 2 times, 1st call raises an error
+x = -1
+@try_times(2)
+def fun1(a):
+    global x
+    x += 1
+    b = 1/x
+    return b
+
+a = fun1(10)
+print(a) # will print '1.0'
 ```
